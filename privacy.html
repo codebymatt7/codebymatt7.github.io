@@ -16,7 +16,7 @@
   </nav>
   <main>
     <h1>Privacy Policy</h1>
-    <p class="muted"><strong>Effective date:</strong> June 24, 2026 &nbsp;·&nbsp; <strong>Last updated:</strong> October 14, 2026</p>
+    <p class="muted"><strong>Effective date:</strong> June 24, 2026 &nbsp;·&nbsp; <strong>Last updated:</strong> December 1, 2026</p>
 
     <p class="lede">OpenAd is built to help you use your phone more intentionally, so
        privacy is central to how it works. The app has no account and no server of ours
@@ -70,17 +70,27 @@
        To tell whether blocking is working, the App also records a few yes/no facts about its
        own setup: whether Screen Time permission is granted, whether any apps are gated,
        whether the block is on, whether a re-lock took effect, and whether notifications are
-       allowed. These events do not contain the identities, selection tokens, or number of the
-       apps or websites you gate, or how you use them. See section 2(d) for analytics
-       details.</p>
+       allowed. When you add to or remove from your block list, the App records that it
+       happened, whether the item was an app, a category or a website (never which one), how
+       you chose to remove it (with an ad, or for free after 24 hours), and whether that left
+       nothing blocked. It also records your streak as a number of days in a row with blocking
+       on, the unlock length you choose (5, 10 or 20 minutes), which of OpenAd's widgets you
+       have added, and whether you sent an invite. These events do not contain the identities,
+       selection tokens, or number of the apps or websites you gate, or how you use them. See
+       section 2(d) for analytics details.</p>
     <p>The reason you pick during setup (for example, better sleep) and your signature are
        stored only on your device, where OpenAd uses them on its block screen and in
        reminders. Analytics records only that a reason was chosen and whether you signed,
        never the reason or the signature.</p>
     <p>Reminders are scheduled on your device from information on your device; nothing is
-       sent anywhere to schedule them. Analytics records when reminders are planned and
-       opened (their type and which message was used). You can turn motivation reminders off
-       in OpenAd's Settings.</p>
+       sent anywhere to schedule them. To time them, the App keeps the times of your recent
+       block-screen taps on your device only; they are never sent. Analytics records when
+       reminders are planned and opened (their type and which message was used). You can turn
+       daily nudges and motivation reminders off in OpenAd's Settings.</p>
+    <p>If you invite a friend, OpenAd opens your iPhone's share sheet with a suggested message
+       and a link to OpenAd on the App Store. You choose whether and where to send it; OpenAd
+       never sees who you send it to. The link carries a campaign code so we can count
+       installs from invites in aggregate, not who sent them.</p>
 
     <h3>c. Advertising data</h3>
     <p>Rewarded ads are delivered by third-party advertising partners. OpenAd currently
@@ -126,13 +136,14 @@
        as device model, OS version, and app version). PostHog also works out an approximate
        location (city and country) from your IP address. If you choose to answer "How did you
        hear about OpenAd?", that answer is recorded too; the question is optional and shown
-       once. To test changes to OpenAd's block screen, PostHog may assign your installation
-       a version of it or a number of daily free passes and record which one, along with
+       once. To test changes to OpenAd's block screen and reminders, PostHog may assign your
+       installation a version of it, a number of daily free passes, or how long a reminder
+       waits, and record which one, along with
        counts of how often you tapped its buttons. Events can be associated with the same installation; we do not provide PostHog with your name or account login. This analytics
        data is <strong>not used to track you across other apps or websites and never includes
        your selected app or website identities, Family Controls tokens, how many apps or
        websites you gate, or activity reports from Apple's Screen Time APIs</strong>. OpenAd's
-       Settings → Privacy → Analytics ID shows the identifier PostHog uses for your
+       Settings → Support → Analytics ID shows the identifier PostHog uses for your
        installation, so you can copy it into a request about your data. Session recording and automatic element
        interaction capture are disabled. We use it only to improve the
        App. PostHog processes this data on our behalf; see
