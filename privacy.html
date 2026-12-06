@@ -64,8 +64,7 @@
     <p>Android has no Screen Time, so the Android version of OpenAd asks for two permissions.
        <strong>Usage access</strong> lets it see which app is open, so it can tell when you open
        an app you chose to block. <strong>Display over other apps</strong> lets it show its block
-       screen on top of that app. While something is blocked, a small "OpenAd is on" notification
-       stays in your notification shade. The list of apps you block, and which app is open, are
+       screen on top of that app. The list of apps you block, and which app is open, are
        read and stored only on your device. <strong>They are never sent to us, to analytics, or to
        advertisers</strong>, and OpenAd doesn't record how long you use any app. You can turn either
        permission off at any time in Android Settings; blocking then stops until you turn it back on.</p>
@@ -160,9 +159,10 @@
        counts of how often you tapped its buttons. Events can be associated with the same installation; we do not provide PostHog with your name or account login. This analytics
        data is <strong>not used to track you across other apps or websites and never includes
        your selected app or website identities, Family Controls tokens, how many apps or
-       websites you gate, or activity reports from Apple's Screen Time APIs</strong>. OpenAd's
-       Settings → Support → Analytics ID shows the identifier PostHog uses for your
-       installation, so you can copy it into a request about your data. Session recording and automatic element
+       websites you gate, or activity reports from Apple's Screen Time APIs</strong>. On iPhone,
+       OpenAd's Settings → Support → Analytics ID shows the identifier PostHog uses for your
+       installation, so you can copy it into a request about your data (the Android version
+       doesn't show it yet). Session recording and automatic element
        interaction capture are disabled. We use it only to improve the
        App. PostHog processes this data on our behalf; see
        <a href="https://posthog.com/privacy" rel="noopener">posthog.com/privacy</a>.</p>
@@ -198,8 +198,9 @@
        processed by third-party providers is subject to their retention policies;
        deleting the App does not automatically delete those records. For questions or
        deletion requests, contact us at the address below or use the provider's privacy
-       controls. For a request about analytics data, include the Analytics ID from OpenAd's
-       Settings → Support so we can find your installation's records.</p>
+       controls. For a request about analytics data on iPhone, include the Analytics ID from
+       OpenAd's Settings → Support so we can find your installation's records. On Android, email
+       us from OpenAd's Settings → Send Feedback.</p>
 
     <h2>5. Children's privacy</h2>
     <p>The App is intended for users aged 13 and older. We do not knowingly collect
